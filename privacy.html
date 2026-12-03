@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for the personal Research Hub monitoring and backup application.">
+  <title>Privacy Policy — Research Hub</title>
+  <style>
+    :root { color-scheme: light; --ink:#17212b; --muted:#526170; --line:#d7e0e7; --accent:#145c8e; --paper:#f5f8fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { width:min(800px, calc(100% - 2rem)); margin:5vh auto; padding:clamp(1.5rem,5vw,3.5rem); background:white; border:1px solid var(--line); border-radius:1rem; }
+    h1 { font-size:clamp(2rem,6vw,3rem); line-height:1.15; }
+    h2 { margin-top:2rem; font-size:1.25rem; }
+    p, li { color:var(--muted); }
+    a { color:var(--accent); }
+    nav { margin-bottom:2rem; }
+    footer { margin-top:2.5rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Breadcrumb"><a href="index.html">Research Hub</a></nav>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: December 2, 2026</p>
+
+    <h2>Purpose and personal use</h2>
+    <p>Research Hub is a personal research monitoring and backup application. It creates monitoring snapshots for the owner’s own review and record keeping. This public website contains general product information and this policy; it does not host monitoring snapshots or production reports.</p>
+
+    <h2>Information in monitoring snapshots</h2>
+    <p>Depending on the enabled monitoring sources, a snapshot may contain operational status, market-data quality and coverage, schedule results, signals, candidate or trade-plan summaries, account NAV and cash summaries, positions, exceptions, snapshot identifiers, timestamps, and content hashes. The owner should review a snapshot before publishing or sharing it.</p>
+
+    <h2>Google Drive and OAuth</h2>
+    <p>When the owner enables Drive publishing, the Ubuntu-hosted rclone integration uses Google OAuth with the <code>drive.file</code> scope. This scope permits access to specific Drive files created by or explicitly authorized for the app; it is not the full-Drive scope. The integration stores monitoring snapshots in the owner’s Google Drive. Files are not intentionally configured for public link access by the publisher.</p>
+    <p>The rclone OAuth configuration and token are stored locally on the owner’s Ubuntu host. This website does not receive or store Google OAuth credentials, access tokens, or refresh tokens. The public repository is not used to store snapshots or credentials.</p>
+
+    <h2>ChatGPT access</h2>
+    <p>The owner may separately connect Google Drive to their ChatGPT account to read authorized snapshots for monitoring and reporting. That access is controlled by the Google account permissions and the connected-app permissions the owner grants to ChatGPT. Research Hub does not receive the owner’s ChatGPT conversations. Google and OpenAI may process data under their own services and policies when the owner uses those services.</p>
+
+    <h2>Sharing and sale</h2>
+    <p>Research Hub does not sell personal information. Drive snapshots are intended to remain in the owner’s private Drive. The owner controls any sharing permissions applied to Drive files; this application does not intentionally enable “Anyone with the link” access.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>The local monitoring export keeps versioned snapshots and does not automatically prune that history. The Drive publisher does not intentionally delete remote files. The owner can delete Drive files using Google Drive; Google’s own Trash and revision-retention behavior applies. Replacing a latest snapshot may update the existing Drive file, while any retained Drive revisions are governed by Google’s policies and settings. Local copies remain until removed by the owner or the host’s normal data-management process.</p>
+
+    <h2>Revoking access</h2>
+    <p>The owner can revoke rclone’s Google access from the Google Account page for third-party connections and can remove the local rclone configuration from the Ubuntu host. Revocation stops future OAuth access but does not automatically delete snapshots already stored in Drive. The owner can separately disconnect Google Drive from ChatGPT in ChatGPT’s connected-app settings and remove that app’s Google access from the Google Account.</p>
+
+    <h2>Changes</h2>
+    <p>This policy may be updated if the application’s data handling changes. The date above identifies the latest revision published on this site.</p>
+
+    <footer><a href="index.html">Back to Research Hub</a></footer>
+  </main>
+</body>
+</html>
